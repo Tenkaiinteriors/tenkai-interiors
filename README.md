@@ -2,4 +2,5 @@
 
 <a id="Click Here to Join Empire Duels™ Discord Server">https://discord.gg/AtAtHJrfhW</>
 
-![](https://github.com/user-attachments/assets/c8f195be-77be-48b3-9e21-c7a024d551b5)
+![](https://github.com/user-attachments/assets/8f1de2dc-2ff0-4f76-910a-74c131ff09f0)
+
