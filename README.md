@@ -2,4 +2,5 @@
 
 <a id="Click Here to Join 【EU】FlowerGames ⚽ Gamble & Chill ♨ Unlocks & More ☆ Discord Server">https://discord.gg/CVM3TupyZW</>
 
-[![Join Our Discord](https://your-image-host.com/discord-banner.png)](https://discord.gg/YOURINVITE)
+[![Join Our Discord](https://i.imgur.com/cYgMMUa.png)](https://discord.gg/YOURINVITE)
+
