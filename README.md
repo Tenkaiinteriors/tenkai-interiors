@@ -4,3 +4,5 @@
 
 [![Join Our Discord](https://i.imgur.com/cYgMMUa.png)](https://discord.gg/YOURINVITE)
 
+
+[url=https://discord.gg/YOURINVITE][img][https://i.imgur.com/cYgMMUa.png[/img][/url]
